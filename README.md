@@ -84,3 +84,21 @@ Interactive Power BI dashboard covering five key areas:
 **Tools:** Power BI, SQL, Python, Excel
 
 *Dashboard screenshots and live dashboard link will be added soon.*
+
+
+## 📸 Dashboard Screenshots
+
+### 1. Executive Overview
+![Executive Overview](Dashboard_Screenshots/01_Executive_Overview.png)
+
+### 2. Night vs Day Performance
+![Night vs Day](Dashboard_Screenshots/02_Night_vs_Day.png)
+
+### 3. City Performance
+![City Performance](Dashboard_Screenshots/03_City_Performance.png)
+
+### 4. Experiment Analysis
+![Experiment Analysis](Dashboard_Screenshots/04_Experiment_Analysis.png)
+
+### 5. Order Status & Data Quality
+![Order Status and Data Quality](Dashboard_Screenshots/05_Refund_Quality.png)

@@ -70,3 +70,17 @@ Zippto-Night-Owl-Analytics/
 ## 👨‍💻 Project Outcome
 
 Developed an interactive five-page Power BI dashboard and performed end-to-end analysis using SQL and Python to generate actionable business insights.
+
+## 📊 Dashboard Preview
+
+Interactive Power BI dashboard covering five key areas:
+
+1. Executive Overview
+2. Night vs Day Performance
+3. City Performance
+4. Experiment Analysis
+5. Refund & Data Quality Analysis
+
+**Tools:** Power BI, SQL, Python, Excel
+
+*Dashboard screenshots and live dashboard link will be added soon.*

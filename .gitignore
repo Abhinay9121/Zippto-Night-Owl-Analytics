@@ -1,0 +1,25 @@
+# Original raw data – do not upload
+Raw_data/
+
+# Temporary and system files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Power BI temporary files
+*.tmp
+
+# Customer-level datasets
+cleaned_data/cleaned_orders.csv
+cleaned_data/experiment_assignment.csv
+
+# Google Colab exported HTML assets
+Python/* - Colab_files/
+
+# Power BI file containing imported datasets
+Power BI/*.pbix

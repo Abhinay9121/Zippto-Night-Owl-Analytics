@@ -1,0 +1,72 @@
+# 🌙 Zippto Night Owl Analytics
+
+### Business Performance & Night Operations Analysis
+
+## 📌 Project Overview
+
+Zippto Night Owl Analytics is an end-to-end data analytics project focused on understanding quick-commerce business performance across four Indian cities: Bengaluru, Mumbai, Gurugram, and Hyderabad.
+
+The project analyzes customer orders, revenue, night-time operations, city-wise profitability, and the impact of a free-delivery experiment.
+
+## 🎯 Business Objectives
+
+- Analyze overall business performance.
+- Compare day-time and night-time orders.
+- Evaluate city-wise night operations.
+- Measure the impact of free delivery.
+- Understand operational costs and contribution margins.
+- Validate data quality.
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| MySQL | Data querying and analysis |
+| Python | Data cleaning and analysis |
+| Pandas | Data processing |
+| Excel | Data validation |
+| Power BI | Interactive dashboard |
+| GitHub | Project documentation and portfolio |
+
+## 📊 Key Findings
+
+- Total delivered orders: 316,981
+- Total GMV: ₹17.96 Crore
+- Night orders: 29,343
+- Night order share: 9.26%
+- Average Order Value: ₹566.69
+- Night AOV: ₹475.08
+
+### Free Delivery Experiment
+
+- Approximately 14.85% increase in average night orders per customer.
+- Customer conversion improved slightly.
+- Contribution per night order decreased from -₹8.25 to -₹32.97.
+
+## 📁 Project Structure
+
+```text
+Zippto-Night-Owl-Analytics/
+│
+├── Documentation/
+├── Raw_Data/
+├── Cleaned_Data/
+├── SQL/
+├── Python/
+├── Power BI/
+│   └── Zippto_Night_Owl_Analytics.pbix
+│
+└── README.md
+```
+
+## 💡 Business Recommendations
+
+- Improve night-time operational efficiency.
+- Monitor city-wise contribution margins.
+- Use targeted free-delivery promotions.
+- Review rider and store operating costs.
+- Focus on sustainable customer retention.
+
+## 👨‍💻 Project Outcome
+
+Developed an interactive five-page Power BI dashboard and performed end-to-end analysis using SQL and Python to generate actionable business insights.

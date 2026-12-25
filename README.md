@@ -85,6 +85,18 @@ Interactive Power BI dashboard covering five key areas:
 
 *Dashboard screenshots and live dashboard link will be added soon.*
 
+## 📊 Live Dashboard
+
+Explore the interactive Zippto Night Owl Analytics dashboard:
+
+[**Open Live Dashboard – Zippto | Night Owl Analytics**](https://datastudio.google.com/reporting/24ef524e-e0b0-4c31-81a0-ac9f8f654872)
+
+The dashboard presents:
+- Executive KPI overview
+- Night vs Day performance
+- City-level night order performance and profitability
+- Free delivery experiment analysis
+
 
 ## 📸 Dashboard Screenshots
 

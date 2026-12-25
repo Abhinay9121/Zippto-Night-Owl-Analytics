@@ -98,6 +98,13 @@ The dashboard presents:
 - Free delivery experiment analysis
 
 
+## 📄 Final Project Report
+
+Read the complete project report, including methodology, business findings, experiment analysis and CFO recommendations.
+
+[**View Final Project Report (PDF)**](Documentation/Zippto_Night_Owl_Analytics_Final_Report.pdf)
+
+
 ## 📸 Dashboard Screenshots
 
 ### 1. Executive Overview

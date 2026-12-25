@@ -52,22 +52,21 @@ The project analyzes customer orders, revenue, night-time operations, city-wise 
 
 **Business Insight:** Free delivery increased night-order activity by 14.86%, but contribution per order decreased by ₹24.73. This indicates that increased order volume does not necessarily result in improved profitability.
 
+*Note: Experiment contribution per order is calculated before night store operating costs.*
 
-## 📁 Project Structure
 
 ```text
 Zippto-Night-Owl-Analytics/
 │
+├── Dashboard_Screenshots/
 ├── Documentation/
-├── Raw_Data/
-├── Cleaned_Data/
-├── SQL/
+│   └── Zippto_Night_Owl_Analytics_Final_Report.pdf
 ├── Python/
-├── Power BI/
-│   └── Zippto_Night_Owl_Analytics.pbix
-│
+├── SQL/
+├── cleaned_data/
+├── .gitignore
 └── README.md
-```
+```  
 
 ## 💡 Business Recommendations
 
@@ -79,7 +78,7 @@ Zippto-Night-Owl-Analytics/
 
 ## 👨‍💻 Project Outcome
 
-Developed an interactive five-page Power BI dashboard and performed end-to-end analysis using SQL and Python to generate actionable business insights.
+Developed a five-page Power BI dashboard and published an interactive dashboard using Looker Studio. Performed end-to-end analysis using SQL and Python to generate actionable business insights.
 
 ## 📊 Dashboard Preview
 
@@ -93,7 +92,6 @@ Interactive Power BI dashboard covering five key areas:
 
 **Tools:** Power BI, SQL, Python, Excel
 
-*Dashboard screenshots and live dashboard link will be added soon.*
 
 ## 📊 Live Dashboard
 

@@ -12,17 +12,6 @@ SELECT
 FROM experiment_assignment
 GROUP BY experiment_group;
 
--- Step 8: Calculate night orders per assigned user (Q12)
-WITH customer_night_orders AS (
-    SELECT
-        customer_id,
-        COUNT(*) AS night_orders
-    FROM cleaned_orders
-    WHERE status = 'DELIVERED'
-      AND created_at_ist >= '2026-09-28 00:00:00'
-      AND HOUR(created_at_ist) < 4
-    GROUP BY customer_id
-    
     
     
 -- Step 9: Calculate percentage lift

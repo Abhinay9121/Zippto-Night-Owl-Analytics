@@ -31,17 +31,27 @@ The project analyzes customer orders, revenue, night-time operations, city-wise 
 ## 📊 Key Findings
 
 - Total delivered orders: 316,981
-- Total GMV: ₹17.96 Crore
-- Night orders: 29,343
+- Night delivered orders: 29,343
 - Night order share: 9.26%
-- Average Order Value: ₹566.69
+- Day AOV: ₹576.04
 - Night AOV: ₹475.08
+- Day on-time delivery: 66.58%
+- Night on-time delivery: 80.31%
+- Day contribution per order: ₹97.17
+- Night contribution per order: -₹21.52
+- Night repeat customer rate: 85.72%
+- Night refund rate: 2.72%
 
-### Free Delivery Experiment
+### Free-Delivery Experiment
 
-- Approximately 14.85% increase in average night orders per customer.
-- Customer conversion improved slightly.
-- Contribution per night order decreased from -₹8.25 to -₹32.97.
+- Control group orders per assigned user: 0.6501
+- Free-delivery group orders per assigned user: 0.7467
+- Night order lift: 14.86%
+- Control contribution per order: ₹61.99
+- Free-delivery contribution per order: ₹37.26
+
+**Business Insight:** Free delivery increased night-order activity by 14.86%, but contribution per order decreased by ₹24.73. This indicates that increased order volume does not necessarily result in improved profitability.
+
 
 ## 📁 Project Structure
 
